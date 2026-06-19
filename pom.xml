@@ -19,7 +19,7 @@
     <jackson.version>2.21.3</jackson.version>
     <junit.version>6.1.0</junit.version>
     <picocli.version>4.7.7</picocli.version>
-    <tamboui.version>0.3.0</tamboui.version>
+    <tamboui.version>0.4.0</tamboui.version>
 
     <!-- Maven plugins -->
     <maven-plugin-clean.version>3.5.0</maven-plugin-clean.version>
